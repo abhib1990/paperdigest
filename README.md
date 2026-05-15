@@ -6,7 +6,7 @@
 
 ## 🔗 Live Demo
 
-👉 **[Launch PaperDigest](https://your-username.github.io/paperdigest)**
+👉 **[Launch PaperDigest](https://abhib1990.github.io/paperdigest)**
 
 ---
 
@@ -74,19 +74,6 @@ Configure any of these from the settings drawer:
 paperdigest/
 └── paperdigest.html    ← The entire app in a single file
 ```
-
----
-
-## 🤖 Built With Claude
-
-This app was designed and built in collaboration with **Claude (Anthropic)**. Claude assisted with:
-- Application architecture and UX design
-- AI prompt engineering for structured paper analysis
-- PDF parsing and multi-provider API integration
-- The interactive SVG concept map renderer
-- Follow-up Q&A with rich Markdown + math rendering
-
----
 
 ## 📄 License
 
